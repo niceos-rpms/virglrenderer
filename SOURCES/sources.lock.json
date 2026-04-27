@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "virglrenderer-1.2.0.tar.bz2",
+      "gost12": "09f950530676fecf81b7b11aa6f4ad54eb68cbda6e5103d26708e279f5bba415",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "virglrenderer-1.2.0.tar.bz2",
+      "remote_url": "https://gitlab.freedesktop.org/virgl/virglrenderer/-/archive/1.2.0/virglrenderer-1.2.0.tar.bz2",
+      "sha256": "f4f52db11297b52b35c8c2d5bf5e21b7997b52f8bfad99ea2b1c155997cff4ad",
+      "size": 868055,
+      "token": "https://gitlab.freedesktop.org/virgl/virglrenderer/-/archive/1.2.0/virglrenderer-1.2.0.tar.bz2",
+      "wanted": "virglrenderer-1.2.0.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "virglrenderer",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.2.0-1",
+    "name": "virglrenderer",
+    "release": "1",
+    "version": "1.2.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "virglrenderer.spec",
+    "gost12": "5b89fa8e1c8bb5ce029de381c69c700ef214d5506d3d583c9ebb4b6584a377ba",
+    "preprocessed_sha256": "80797b937b88f146ffca0c2f2f229a808bfa720c9c0422e7b764af46faeaf207",
+    "sha256": "c7b2d2f3da133ca009d3a5c893902edb1effe606ffaf95bb97b9ef1585f85f6f"
+  }
+}

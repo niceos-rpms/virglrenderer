@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:virglrenderer:virglrenderer:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "libva-devel",
+      "meson",
+      "pkgconfig(egl)",
+      "pkgconfig(epoxy)",
+      "pkgconfig(gbm)",
+      "pkgconfig(libdrm)",
+      "python3",
+      "python3-PyYAML"
+    ],
+    "Requires": [
+      "virglrenderer(x86-64) = 1.2.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/virglrenderer@1.2.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "211c406b28bdd4c6d2089838d80f6987a5761d22f72ec4e24064cec65a90f532",
+  "metadata_format": 2,
+  "package_dir": "virglrenderer",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/virglrenderer.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "virglrenderer-1.2.0.tar.bz2",
+        "gost12": "09f950530676fecf81b7b11aa6f4ad54eb68cbda6e5103d26708e279f5bba415",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "virglrenderer-1.2.0.tar.bz2",
+        "remote_url": "https://gitlab.freedesktop.org/virgl/virglrenderer/-/archive/1.2.0/virglrenderer-1.2.0.tar.bz2",
+        "sha256": "f4f52db11297b52b35c8c2d5bf5e21b7997b52f8bfad99ea2b1c155997cff4ad",
+        "size": 868055,
+        "token": "https://gitlab.freedesktop.org/virgl/virglrenderer/-/archive/1.2.0/virglrenderer-1.2.0.tar.bz2",
+        "wanted": "virglrenderer-1.2.0.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.0-1",
+    "gost12": "5b89fa8e1c8bb5ce029de381c69c700ef214d5506d3d583c9ebb4b6584a377ba",
+    "license": "MIT",
+    "name_tag": "virglrenderer",
+    "preprocessed_sha256": "80797b937b88f146ffca0c2f2f229a808bfa720c9c0422e7b764af46faeaf207",
+    "release": "1",
+    "sha256": "c7b2d2f3da133ca009d3a5c893902edb1effe606ffaf95bb97b9ef1585f85f6f",
+    "summary": "Virgl rendering library",
+    "url": "https://gitlab.freedesktop.org/virgl/virglrenderer",
+    "version": "1.2.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gitlab.freedesktop.org"
+    ]
+  }
+}

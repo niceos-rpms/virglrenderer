@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/virgl/virglrenderer"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "virglrenderer",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "virglrenderer"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c7b2d2f3da133ca009d3a5c893902edb1effe606ffaf95bb97b9ef1585f85f6f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "211c406b28bdd4c6d2089838d80f6987a5761d22f72ec4e24064cec65a90f532"
+        }
+      ],
+      "purl": "pkg:rpm/virglrenderer@1.2.0-1",
+      "type": "library",
+      "version": "1.2.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f4f52db11297b52b35c8c2d5bf5e21b7997b52f8bfad99ea2b1c155997cff4ad"
+        }
+      ],
+      "name": "virglrenderer-1.2.0.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gitlab.freedesktop.org/virgl/virglrenderer/-/archive/1.2.0/virglrenderer-1.2.0.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "virglrenderer-1.2.0.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/virgl/virglrenderer"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "virglrenderer",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "virglrenderer"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c7b2d2f3da133ca009d3a5c893902edb1effe606ffaf95bb97b9ef1585f85f6f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "211c406b28bdd4c6d2089838d80f6987a5761d22f72ec4e24064cec65a90f532"
+        }
+      ],
+      "purl": "pkg:rpm/virglrenderer@1.2.0-1",
+      "type": "library",
+      "version": "1.2.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
